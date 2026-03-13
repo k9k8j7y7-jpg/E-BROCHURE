@@ -1,0 +1,22 @@
+# Database configuration
+config.php
+
+# Admin credentials/backups (if any)
+admin/api_mysql.php
+admin/api_mysql_fixed.php
+
+# Media and Uploads
+assets/uploads/*
+!assets/uploads/.gitkeep
+
+# Project archives
+*.zip
+*.rar
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code / IDE
+.vscode/
+.idea/

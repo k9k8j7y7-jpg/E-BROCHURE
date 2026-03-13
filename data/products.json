@@ -1,0 +1,85 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "code": "WTC-X2026",
+            "image": "assets/images/p1.png",
+            "themeColor": "#5c5c5c",
+            "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+            "translations": {
+                "ko": {
+                    "title": "미니멀리스트 타임피스",
+                    "description": "심플함의 미학을 담은 2026 에디션 워치. 정교한 마감과 유대를 넘나드는 디자인.",
+                    "specs": "케이스: 40mm 스테인리스 스틸\n무브먼트: 자동 기계식\n방수: 50m\n스트랩: 이탈리안 베지터블 레더",
+                    "price": "₩450,000"
+                },
+                "en": {
+                    "title": "Minimalist Timepiece",
+                    "description": "2026 Edition Watch embodying the aesthetics of simplicity. Precision finish and timeless design.",
+                    "specs": "Case: 40mm Stainless Steel\nMovement: Automatic Mechanical\nWater Resistance: 50m\nStrap: Italian Vegetable Leather",
+                    "price": "$380"
+                },
+                "zh": {
+                    "title": "极简时计",
+                    "description": "蕴含简约美学的2026版腕表。精巧的工艺与超越时代的设计。",
+                    "specs": "表壳：40mm 不锈钢\n机芯：自动机械\n防水：50米\n表带：意大利植鞣皮",
+                    "price": "¥2,680"
+                }
+            }
+        },
+        {
+            "id": 2,
+            "code": "SC-ORG-01",
+            "image": "assets/images/p2.png",
+            "themeColor": "#7c8c7c",
+            "videoUrl": "",
+            "translations": {
+                "ko": {
+                    "title": "오가닉 세럼 리페어",
+                    "description": "자연의 생명력을 그대로 담은 프리미엄 스킨케어. 피부 본연의 힘을 깨워주는 혁신적 포뮬러.",
+                    "specs": "용량: 50ml\n주성분: 병풀추출물, 히알루론산\n피부타입: 모든 피부용",
+                    "price": "₩85,000"
+                },
+                "en": {
+                    "title": "Organic Serum Repair",
+                    "description": "Premium skincare containing the vitality of nature. Innovative formula that awakens the skin's natural power.",
+                    "specs": "Volume: 50ml\nMain Ingredients: Centella Asiatica, Hyaluronic Acid\nSkin Type: All Skin Types",
+                    "price": "$65"
+                },
+                "zh": {
+                    "title": "有机修护精华",
+                    "description": "蕴含大自然生命力的顶级护肤品。唤醒肌肤原生力量의 创新配方。",
+                    "specs": "容量：50ml\n主要成分：积雪草提取物，透明质酸\n肤质：适用于所有肤质",
+                    "price": "¥460"
+                }
+            }
+        },
+        {
+            "id": 3,
+            "code": "BG-ELITE-L",
+            "image": "assets/images/p3.png",
+            "themeColor": "#8e7b6d",
+            "videoUrl": "",
+            "translations": {
+                "ko": {
+                    "title": "엘리트 레더 핸드백",
+                    "description": "장인 정신이 깃든 이탈리안 가죽 핸드백. 현대적 실루엣과 클래식한 우아함의 완벽한 조화.",
+                    "specs": "소재: 풀그레인 나파 가죽\n사이즈: 28 x 20 x 12 cm\n컬러: 클래식 브라운",
+                    "price": "₩1,200,000"
+                },
+                "en": {
+                    "title": "Elite Leather Handbag",
+                    "description": "Artisan-crafted Italian leather handbag. Perfect harmony of modern silhouette and classic elegance.",
+                    "specs": "Material: Full-grain Nappa Leather\nSize: 28 x 20 x 12 cm\nColor: Classic Brown",
+                    "price": "$950"
+                },
+                "zh": {
+                    "title": "精英皮革手提包",
+                    "description": "匠心打造의 意大利面料手提包。现代轮廓与古典优雅의 完美融合。",
+                    "specs": "材质：全粒面纳帕皮\n尺寸：28 x 20 x 12 cm\n颜色：经典棕色",
+                    "price": "¥6,800"
+                }
+            }
+        }
+    ]
+}
